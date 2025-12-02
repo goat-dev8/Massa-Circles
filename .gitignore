@@ -1,0 +1,102 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build outputs
+dist/
+build/
+out/
+*.wasm
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+front/.env
+contracts/*/.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Package manager locks (keep one, ignore others if not used)
+# Uncomment the ones you don't use
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Massa specific
+*.keys
+wallet.yaml
+node_secret.key
+staking_keys/
+
+# Contract build artifacts (keep source, ignore compiled)
+contracts/*/build/
+contracts/*/target/
+
+# Documentation files (keep README)
+plan.md
+massa-docs.md
+dusa-docs.md
+example.md
+SUMMARY.md
+
+# Secrets and credentials
+*.pem
+*.key
+*.secret
+secrets/
+.secrets/
+
+# Editor backups
+*~
+\#*\#
+
+# Debug
+.debug/
+
+# Cache
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+
+# Misc
+*.local
+.vercel
+.netlify
